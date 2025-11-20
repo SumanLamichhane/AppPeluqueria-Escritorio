@@ -1,0 +1,123 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Desarrollo de interfaces\\UD2\\ProyectoPelu\\ProyectoPelu\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{45F946F4-1F4F-47BE-A89D-BF524E450CB6}|ProyectoPelu\\ProyectoPelu.csproj|E:\\Desarrollo de interfaces\\UD2\\ProyectoPelu\\ProyectoPelu\\proyectopelu\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{45F946F4-1F4F-47BE-A89D-BF524E450CB6}|ProyectoPelu\\ProyectoPelu.csproj|solutionrelative:proyectopelu\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45F946F4-1F4F-47BE-A89D-BF524E450CB6}|ProyectoPelu\\ProyectoPelu.csproj|E:\\Desarrollo de interfaces\\UD2\\ProyectoPelu\\ProyectoPelu\\proyectopelu\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{45F946F4-1F4F-47BE-A89D-BF524E450CB6}|ProyectoPelu\\ProyectoPelu.csproj|solutionrelative:proyectopelu\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45F946F4-1F4F-47BE-A89D-BF524E450CB6}|ProyectoPelu\\ProyectoPelu.csproj|E:\\Desarrollo de interfaces\\UD2\\ProyectoPelu\\ProyectoPelu\\proyectopelu\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{45F946F4-1F4F-47BE-A89D-BF524E450CB6}|ProyectoPelu\\ProyectoPelu.csproj|solutionrelative:proyectopelu\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45F946F4-1F4F-47BE-A89D-BF524E450CB6}|ProyectoPelu\\ProyectoPelu.csproj|e:\\desarrollo de interfaces\\ud2\\proyectopelu\\proyectopelu\\proyectopelu\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45F946F4-1F4F-47BE-A89D-BF524E450CB6}|ProyectoPelu\\ProyectoPelu.csproj|solutionrelative:proyectopelu\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45F946F4-1F4F-47BE-A89D-BF524E450CB6}|ProyectoPelu\\ProyectoPelu.csproj|e:\\desarrollo de interfaces\\ud2\\proyectopelu\\proyectopelu\\proyectopelu\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45F946F4-1F4F-47BE-A89D-BF524E450CB6}|ProyectoPelu\\ProyectoPelu.csproj|solutionrelative:proyectopelu\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45F946F4-1F4F-47BE-A89D-BF524E450CB6}|ProyectoPelu\\ProyectoPelu.csproj|e:\\desarrollo de interfaces\\ud2\\proyectopelu\\proyectopelu\\proyectopelu\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45F946F4-1F4F-47BE-A89D-BF524E450CB6}|ProyectoPelu\\ProyectoPelu.csproj|solutionrelative:proyectopelu\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form3.cs",
+              "DocumentMoniker": "E:\\Desarrollo de interfaces\\UD2\\ProyectoPelu\\ProyectoPelu\\ProyectoPelu\\Form3.cs",
+              "RelativeDocumentMoniker": "ProyectoPelu\\Form3.cs",
+              "ToolTip": "E:\\Desarrollo de interfaces\\UD2\\ProyectoPelu\\ProyectoPelu\\ProyectoPelu\\Form3.cs",
+              "RelativeToolTip": "ProyectoPelu\\Form3.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAswBoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T19:42:15.426Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form3.cs [Dise\u00F1o]",
+              "DocumentMoniker": "E:\\Desarrollo de interfaces\\UD2\\ProyectoPelu\\ProyectoPelu\\ProyectoPelu\\Form3.cs",
+              "RelativeDocumentMoniker": "ProyectoPelu\\Form3.cs",
+              "ToolTip": "E:\\Desarrollo de interfaces\\UD2\\ProyectoPelu\\ProyectoPelu\\ProyectoPelu\\Form3.cs [Dise\u00F1o]",
+              "RelativeToolTip": "ProyectoPelu\\Form3.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T19:42:12.406Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Form2.cs",
+              "DocumentMoniker": "E:\\Desarrollo de interfaces\\UD2\\ProyectoPelu\\ProyectoPelu\\ProyectoPelu\\Form2.cs",
+              "RelativeDocumentMoniker": "ProyectoPelu\\Form2.cs",
+              "ToolTip": "E:\\Desarrollo de interfaces\\UD2\\ProyectoPelu\\ProyectoPelu\\ProyectoPelu\\Form2.cs",
+              "RelativeToolTip": "ProyectoPelu\\Form2.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAmwBoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T07:20:12.531Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form2.cs [Dise\u00F1o]",
+              "DocumentMoniker": "E:\\Desarrollo de interfaces\\UD2\\ProyectoPelu\\ProyectoPelu\\ProyectoPelu\\Form2.cs",
+              "RelativeDocumentMoniker": "ProyectoPelu\\Form2.cs",
+              "ToolTip": "E:\\Desarrollo de interfaces\\UD2\\ProyectoPelu\\ProyectoPelu\\ProyectoPelu\\Form2.cs [Dise\u00F1o]",
+              "RelativeToolTip": "ProyectoPelu\\Form2.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T07:12:46.471Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "E:\\Desarrollo de interfaces\\UD2\\ProyectoPelu\\ProyectoPelu\\ProyectoPelu\\Form1.cs",
+              "RelativeDocumentMoniker": "ProyectoPelu\\Form1.cs",
+              "ToolTip": "E:\\Desarrollo de interfaces\\UD2\\ProyectoPelu\\ProyectoPelu\\ProyectoPelu\\Form1.cs",
+              "RelativeToolTip": "ProyectoPelu\\Form1.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAowCkAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T16:51:32.426Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Dise\u00F1o]",
+              "DocumentMoniker": "E:\\Desarrollo de interfaces\\UD2\\ProyectoPelu\\ProyectoPelu\\ProyectoPelu\\Form1.cs",
+              "RelativeDocumentMoniker": "ProyectoPelu\\Form1.cs",
+              "ToolTip": "E:\\Desarrollo de interfaces\\UD2\\ProyectoPelu\\ProyectoPelu\\ProyectoPelu\\Form1.cs [Dise\u00F1o]",
+              "RelativeToolTip": "ProyectoPelu\\Form1.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T15:03:42.533Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

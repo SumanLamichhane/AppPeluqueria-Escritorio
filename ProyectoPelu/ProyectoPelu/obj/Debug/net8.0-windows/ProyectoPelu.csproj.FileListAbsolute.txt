@@ -1,0 +1,73 @@
+C:\Users\David\Desktop\Ejercicios Sole\ProyectoPelu\ProyectoPelu\bin\Debug\net8.0-windows\ProyectoPelu.exe
+C:\Users\David\Desktop\Ejercicios Sole\ProyectoPelu\ProyectoPelu\bin\Debug\net8.0-windows\ProyectoPelu.deps.json
+C:\Users\David\Desktop\Ejercicios Sole\ProyectoPelu\ProyectoPelu\bin\Debug\net8.0-windows\ProyectoPelu.runtimeconfig.json
+C:\Users\David\Desktop\Ejercicios Sole\ProyectoPelu\ProyectoPelu\bin\Debug\net8.0-windows\ProyectoPelu.dll
+C:\Users\David\Desktop\Ejercicios Sole\ProyectoPelu\ProyectoPelu\bin\Debug\net8.0-windows\ProyectoPelu.pdb
+C:\Users\David\Desktop\Ejercicios Sole\ProyectoPelu\ProyectoPelu\obj\Debug\net8.0-windows\ProyectoPelu.Form1.resources
+C:\Users\David\Desktop\Ejercicios Sole\ProyectoPelu\ProyectoPelu\obj\Debug\net8.0-windows\ProyectoPelu.Properties.Resources.resources
+C:\Users\David\Desktop\Ejercicios Sole\ProyectoPelu\ProyectoPelu\obj\Debug\net8.0-windows\ProyectoPelu.csproj.GenerateResource.cache
+C:\Users\David\Desktop\Ejercicios Sole\ProyectoPelu\ProyectoPelu\obj\Debug\net8.0-windows\ProyectoPelu.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\David\Desktop\Ejercicios Sole\ProyectoPelu\ProyectoPelu\obj\Debug\net8.0-windows\ProyectoPelu.AssemblyInfoInputs.cache
+C:\Users\David\Desktop\Ejercicios Sole\ProyectoPelu\ProyectoPelu\obj\Debug\net8.0-windows\ProyectoPelu.AssemblyInfo.cs
+C:\Users\David\Desktop\Ejercicios Sole\ProyectoPelu\ProyectoPelu\obj\Debug\net8.0-windows\ProyectoPelu.csproj.CoreCompileInputs.cache
+C:\Users\David\Desktop\Ejercicios Sole\ProyectoPelu\ProyectoPelu\obj\Debug\net8.0-windows\ProyectoPelu.dll
+C:\Users\David\Desktop\Ejercicios Sole\ProyectoPelu\ProyectoPelu\obj\Debug\net8.0-windows\refint\ProyectoPelu.dll
+C:\Users\David\Desktop\Ejercicios Sole\ProyectoPelu\ProyectoPelu\obj\Debug\net8.0-windows\ProyectoPelu.pdb
+C:\Users\David\Desktop\Ejercicios Sole\ProyectoPelu\ProyectoPelu\obj\Debug\net8.0-windows\ProyectoPelu.genruntimeconfig.cache
+C:\Users\David\Desktop\Ejercicios Sole\ProyectoPelu\ProyectoPelu\obj\Debug\net8.0-windows\ref\ProyectoPelu.dll
+F:\ProyectoPelu\ProyectoPelu\ProyectoPelu\bin\Debug\net8.0-windows\ProyectoPelu.exe
+F:\ProyectoPelu\ProyectoPelu\ProyectoPelu\bin\Debug\net8.0-windows\ProyectoPelu.deps.json
+F:\ProyectoPelu\ProyectoPelu\ProyectoPelu\bin\Debug\net8.0-windows\ProyectoPelu.runtimeconfig.json
+F:\ProyectoPelu\ProyectoPelu\ProyectoPelu\bin\Debug\net8.0-windows\ProyectoPelu.dll
+F:\ProyectoPelu\ProyectoPelu\ProyectoPelu\bin\Debug\net8.0-windows\ProyectoPelu.pdb
+F:\ProyectoPelu\ProyectoPelu\ProyectoPelu\obj\Debug\net8.0-windows\ProyectoPelu.Form1.resources
+F:\ProyectoPelu\ProyectoPelu\ProyectoPelu\obj\Debug\net8.0-windows\ProyectoPelu.Properties.Resources.resources
+F:\ProyectoPelu\ProyectoPelu\ProyectoPelu\obj\Debug\net8.0-windows\ProyectoPelu.csproj.GenerateResource.cache
+F:\ProyectoPelu\ProyectoPelu\ProyectoPelu\obj\Debug\net8.0-windows\ProyectoPelu.GeneratedMSBuildEditorConfig.editorconfig
+F:\ProyectoPelu\ProyectoPelu\ProyectoPelu\obj\Debug\net8.0-windows\ProyectoPelu.AssemblyInfoInputs.cache
+F:\ProyectoPelu\ProyectoPelu\ProyectoPelu\obj\Debug\net8.0-windows\ProyectoPelu.AssemblyInfo.cs
+F:\ProyectoPelu\ProyectoPelu\ProyectoPelu\obj\Debug\net8.0-windows\ProyectoPelu.csproj.CoreCompileInputs.cache
+F:\ProyectoPelu\ProyectoPelu\ProyectoPelu\obj\Debug\net8.0-windows\ProyectoPelu.dll
+F:\ProyectoPelu\ProyectoPelu\ProyectoPelu\obj\Debug\net8.0-windows\refint\ProyectoPelu.dll
+F:\ProyectoPelu\ProyectoPelu\ProyectoPelu\obj\Debug\net8.0-windows\ProyectoPelu.pdb
+F:\ProyectoPelu\ProyectoPelu\ProyectoPelu\obj\Debug\net8.0-windows\ProyectoPelu.genruntimeconfig.cache
+F:\ProyectoPelu\ProyectoPelu\ProyectoPelu\obj\Debug\net8.0-windows\ref\ProyectoPelu.dll
+F:\ProyectoPelu\ProyectoPelu\ProyectoPelu\obj\Debug\net8.0-windows\ProyectoPelu.Form2.resources
+E:\Desarrollo de interfaces\UD2\ProyectoPelu\ProyectoPelu\ProyectoPelu\bin\Debug\net8.0-windows\ProyectoPelu.exe
+E:\Desarrollo de interfaces\UD2\ProyectoPelu\ProyectoPelu\ProyectoPelu\bin\Debug\net8.0-windows\ProyectoPelu.deps.json
+E:\Desarrollo de interfaces\UD2\ProyectoPelu\ProyectoPelu\ProyectoPelu\bin\Debug\net8.0-windows\ProyectoPelu.runtimeconfig.json
+E:\Desarrollo de interfaces\UD2\ProyectoPelu\ProyectoPelu\ProyectoPelu\bin\Debug\net8.0-windows\ProyectoPelu.dll
+E:\Desarrollo de interfaces\UD2\ProyectoPelu\ProyectoPelu\ProyectoPelu\bin\Debug\net8.0-windows\ProyectoPelu.pdb
+E:\Desarrollo de interfaces\UD2\ProyectoPelu\ProyectoPelu\ProyectoPelu\obj\Debug\net8.0-windows\ProyectoPelu.Form1.resources
+E:\Desarrollo de interfaces\UD2\ProyectoPelu\ProyectoPelu\ProyectoPelu\obj\Debug\net8.0-windows\ProyectoPelu.Form2.resources
+E:\Desarrollo de interfaces\UD2\ProyectoPelu\ProyectoPelu\ProyectoPelu\obj\Debug\net8.0-windows\ProyectoPelu.Properties.Resources.resources
+E:\Desarrollo de interfaces\UD2\ProyectoPelu\ProyectoPelu\ProyectoPelu\obj\Debug\net8.0-windows\ProyectoPelu.csproj.GenerateResource.cache
+E:\Desarrollo de interfaces\UD2\ProyectoPelu\ProyectoPelu\ProyectoPelu\obj\Debug\net8.0-windows\ProyectoPelu.GeneratedMSBuildEditorConfig.editorconfig
+E:\Desarrollo de interfaces\UD2\ProyectoPelu\ProyectoPelu\ProyectoPelu\obj\Debug\net8.0-windows\ProyectoPelu.AssemblyInfoInputs.cache
+E:\Desarrollo de interfaces\UD2\ProyectoPelu\ProyectoPelu\ProyectoPelu\obj\Debug\net8.0-windows\ProyectoPelu.AssemblyInfo.cs
+E:\Desarrollo de interfaces\UD2\ProyectoPelu\ProyectoPelu\ProyectoPelu\obj\Debug\net8.0-windows\ProyectoPelu.csproj.CoreCompileInputs.cache
+E:\Desarrollo de interfaces\UD2\ProyectoPelu\ProyectoPelu\ProyectoPelu\obj\Debug\net8.0-windows\ProyectoPelu.dll
+E:\Desarrollo de interfaces\UD2\ProyectoPelu\ProyectoPelu\ProyectoPelu\obj\Debug\net8.0-windows\refint\ProyectoPelu.dll
+E:\Desarrollo de interfaces\UD2\ProyectoPelu\ProyectoPelu\ProyectoPelu\obj\Debug\net8.0-windows\ProyectoPelu.pdb
+E:\Desarrollo de interfaces\UD2\ProyectoPelu\ProyectoPelu\ProyectoPelu\obj\Debug\net8.0-windows\ProyectoPelu.genruntimeconfig.cache
+E:\Desarrollo de interfaces\UD2\ProyectoPelu\ProyectoPelu\ProyectoPelu\obj\Debug\net8.0-windows\ref\ProyectoPelu.dll
+D:\Desarrollo de interfaces\UD2\ProyectoPelu\ProyectoPelu\ProyectoPelu\bin\Debug\net8.0-windows\ProyectoPelu.exe
+D:\Desarrollo de interfaces\UD2\ProyectoPelu\ProyectoPelu\ProyectoPelu\bin\Debug\net8.0-windows\ProyectoPelu.deps.json
+D:\Desarrollo de interfaces\UD2\ProyectoPelu\ProyectoPelu\ProyectoPelu\bin\Debug\net8.0-windows\ProyectoPelu.runtimeconfig.json
+D:\Desarrollo de interfaces\UD2\ProyectoPelu\ProyectoPelu\ProyectoPelu\bin\Debug\net8.0-windows\ProyectoPelu.dll
+D:\Desarrollo de interfaces\UD2\ProyectoPelu\ProyectoPelu\ProyectoPelu\bin\Debug\net8.0-windows\ProyectoPelu.pdb
+D:\Desarrollo de interfaces\UD2\ProyectoPelu\ProyectoPelu\ProyectoPelu\obj\Debug\net8.0-windows\ProyectoPelu.Form1.resources
+D:\Desarrollo de interfaces\UD2\ProyectoPelu\ProyectoPelu\ProyectoPelu\obj\Debug\net8.0-windows\ProyectoPelu.Form2.resources
+D:\Desarrollo de interfaces\UD2\ProyectoPelu\ProyectoPelu\ProyectoPelu\obj\Debug\net8.0-windows\ProyectoPelu.Properties.Resources.resources
+D:\Desarrollo de interfaces\UD2\ProyectoPelu\ProyectoPelu\ProyectoPelu\obj\Debug\net8.0-windows\ProyectoPelu.csproj.GenerateResource.cache
+D:\Desarrollo de interfaces\UD2\ProyectoPelu\ProyectoPelu\ProyectoPelu\obj\Debug\net8.0-windows\ProyectoPelu.GeneratedMSBuildEditorConfig.editorconfig
+D:\Desarrollo de interfaces\UD2\ProyectoPelu\ProyectoPelu\ProyectoPelu\obj\Debug\net8.0-windows\ProyectoPelu.AssemblyInfoInputs.cache
+D:\Desarrollo de interfaces\UD2\ProyectoPelu\ProyectoPelu\ProyectoPelu\obj\Debug\net8.0-windows\ProyectoPelu.AssemblyInfo.cs
+D:\Desarrollo de interfaces\UD2\ProyectoPelu\ProyectoPelu\ProyectoPelu\obj\Debug\net8.0-windows\ProyectoPelu.csproj.CoreCompileInputs.cache
+D:\Desarrollo de interfaces\UD2\ProyectoPelu\ProyectoPelu\ProyectoPelu\obj\Debug\net8.0-windows\ProyectoPelu.dll
+D:\Desarrollo de interfaces\UD2\ProyectoPelu\ProyectoPelu\ProyectoPelu\obj\Debug\net8.0-windows\refint\ProyectoPelu.dll
+D:\Desarrollo de interfaces\UD2\ProyectoPelu\ProyectoPelu\ProyectoPelu\obj\Debug\net8.0-windows\ProyectoPelu.pdb
+D:\Desarrollo de interfaces\UD2\ProyectoPelu\ProyectoPelu\ProyectoPelu\obj\Debug\net8.0-windows\ProyectoPelu.genruntimeconfig.cache
+D:\Desarrollo de interfaces\UD2\ProyectoPelu\ProyectoPelu\ProyectoPelu\obj\Debug\net8.0-windows\ref\ProyectoPelu.dll
+D:\Desarrollo de interfaces\UD2\ProyectoPelu\ProyectoPelu\ProyectoPelu\obj\Debug\net8.0-windows\ProyectoPelu.Form3.resources
+E:\Desarrollo de interfaces\UD2\ProyectoPelu\ProyectoPelu\ProyectoPelu\obj\Debug\net8.0-windows\ProyectoPelu.Form3.resources
